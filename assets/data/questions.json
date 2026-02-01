@@ -1,0 +1,78 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Getting to Know You",
+      "questions": [
+        {
+          "id": "name",
+          "text": "What is your name?",
+          "type": "text"
+        },
+        {
+          "id": "nickname",
+          "text": "What does your partner usually call you?",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "relationship",
+      "title": "Your Connection",
+      "questions": [
+        {
+          "id": "anniversary",
+          "text": "When is your anniversary?",
+          "type": "date"
+        },
+        {
+          "id": "love_language",
+          "text": "What is your primary love language?",
+          "type": "choice",
+          "options": ["Words", "Acts", "Gifts", "Time", "Touch"]
+        }
+      ]
+    },
+    {
+      "id": "habits",
+      "title": "Daily Rhythms",
+      "questions": [
+        {
+          "id": "chronotype",
+          "text": "Are you a morning person or a night owl?",
+          "type": "choice",
+          "options": ["Morning Person", "Night Owl"]
+        },
+        {
+          "id": "comfort_drink",
+          "text": "What's your go-to comfort drink?",
+          "type": "choice",
+          "options": ["Coffee", "Tea", "Hot Choc", "Water"]
+        },
+        {
+          "id": "recharge",
+          "text": "How do you recharge after a long day?",
+          "type": "choice",
+          "options": ["Solitude", "Socializing", "A mix"]
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Growth",
+      "questions": [
+        {
+          "id": "focus",
+          "text": "One thing you're focusing on improving?",
+          "type": "text"
+        },
+        {
+          "id": "learning_style",
+          "text": "How do you prefer to learn new things?",
+          "type": "choice",
+          "options": ["Reading", "Listening", "Hands-on"]
+        }
+      ]
+    }
+  ]
+}
